@@ -1,0 +1,76 @@
+body{
+     color: #4688a9;
+    background-image: 
+        url("img/fondo.jpg"),
+        url("img/fondo.jpg");
+
+    background-repeat: repeat-y, repeat-y;
+
+    background-position: left top, right top;
+
+    background-size: 250px auto, 250px auto;
+
+    background-color: black;
+
+  
+
+    
+}
+.navbar-brand {
+    color: #00bcd4 !important;
+}
+.navbar .btn-outline-light {
+    color: #00bcd4;
+    border-color: #00bcd4;
+}
+
+.navbar .btn-outline-light:hover {
+    background-color: #00bcd4;
+    color: black;
+}
+
+a{
+    color: rgb(0, 204, 255);
+    font-size: 20px;
+}
+
+
+
+a:hover{
+    color: orange;
+}
+
+.categorias{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.categorias a{
+    background-color: rgba(60, 26, 138, 0.42);
+    padding: 15px;
+    border-radius: 10px;
+    color: white;
+    text-decoration: none;
+}
+
+.categorias a:hover{
+    background-color: #ff4655;
+}
+#mensaje{
+color: red;
+font-weight: bold;
+margin-bottom: 15px;
+}
+
+.overlay{
+    background-color: rgba(0, 0, 0, 0.6);
+    min-height: 100vh;
+}
+
+.footer-img{
+    display: block;
+    margin: 50px auto 20px auto;
+    opacity: 0.8;
+}
