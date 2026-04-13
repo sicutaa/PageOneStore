@@ -1,0 +1,38 @@
+{% load static %}  
+ <!DOCTYPE html>
+ <html>
+    
+ <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Juegos RPG </title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <link rel="stylesheet" href="{% static 'tienda/css/estilos.css' %}">
+ </head>
+
+ <body>
+   <div class="container text-center mt-5">
+    <h1> Categoría: RPG</h1>
+    <br><br>
+    <h2>ELDEN RING</h2>
+    <img src="{% static 'tienda/img/er.jpg' %}"width="300">
+    <p>Juego de accion rol y accion aventura con ambientacion fantastica </p>
+    <p>Precio: $40.000</p>
+
+    <h2>Baldur Gates 3</h2>
+    <img src="{% static 'tienda/img/bg3.jpg' %}"width="300">
+
+    <p>juego de rol y accion aventura ambientado en el mundo de Dungeon & Dragons</p>
+
+    <p>Precio: $39.999</p>
+
+</div>
+</body>
+
+<div class="text-center mt-4">
+        <a class="btn btn-outline-light" href="index.html">Volver al inicio</a>
+    </div>
+
+<img class="footer-img" src="{% static 'tienda/img/hada.png' %}"width="200">
+</html>
